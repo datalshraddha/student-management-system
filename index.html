@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advanced Student Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🎓 Student Management System</h1>
+
+    <div class="form-card">
+        <input type="hidden" id="editIndex">
+
+        <input type="text" id="name" placeholder="Student Name">
+        <input type="text" id="roll" placeholder="Roll Number">
+        <input type="number" id="marks" placeholder="Marks">
+
+        <button onclick="addStudent()">Add Student</button>
+        <button onclick="updateStudent()">Update</button>
+        <button onclick="clearForm()">Clear</button>
+    </div>
+
+    <div class="actions">
+        <button onclick="deleteSelected()">Delete Selected</button>
+        <button onclick="deleteAll()">Delete All</button>
+        <button onclick="selectAll()">Select All</button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Select</th>
+                <th>Name</th>
+                <th>Roll No</th>
+                <th>Marks</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="studentTable"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
